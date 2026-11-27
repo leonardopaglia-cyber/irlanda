@@ -1,0 +1,23 @@
+<!-- bandeira-irlanda.html -->
+<canvas width="600" height="400"></canvas>
+
+<script>
+    var tela = document.querySelector('canvas');
+    var pincel = tela.getContext('2d');
+
+    // Faixa esquerda: Verde (#169B62)
+    pincel.fillStyle = '#169B62';
+    pincel.fillRect(0, 0, 200, 400);
+
+    // Faixa central: Branca (#FFFFFF)
+    pincel.fillStyle = '#FFFFFF';
+    pincel.fillRect(200, 0, 200, 400);
+
+    // Faixa direita: Laranja (#FF883E)
+    pincel.fillStyle = '#FF883E';
+    pincel.fillRect(400, 0, 200, 400);
+
+    // Borda fina apenas para destacar a faixa branca no fundo da página
+    pincel.strokeStyle = 'lightgray';
+    pincel.strokeRect(0, 0, 600, 400);
+</script>
